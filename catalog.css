@@ -1,0 +1,75 @@
+#container{
+    height: 900px;
+    width: 1000px;
+    background-color: white;
+    margin-left: 18%;
+}
+h1{
+    margin-left: 18%;
+    color: rgb(22, 22, 92);
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+#card{
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    display: inline-block;
+    margin-left: 22px;
+    margin-top: 20px;
+    border-style: none;
+}
+#div1{
+    height: 200px;
+    width: 300px;
+    background-image: url(images/car7.jfif);
+    border: 2px groove whitesmoke;
+    border-bottom: none;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#div2{
+    height: 200px;
+    width: 300px;
+    background-color: white;
+    border: 2px groove whitesmoke;
+}
+img{
+    height: 200px;
+    width: 300px;
+}
+p{
+    color: #b9b8b8;
+    font-family: "Arial, helvetica, Neue", Helvetica, sans-serif;
+    margin-left: 10px;
+}
+h2{
+    color: rgb(22, 22, 92);
+    font-family: "Arial, helvetica, Neue", Helvetica, sans-serif;
+    font-size: 20px;
+    margin-left: 10px;
+}
+#p1{
+    font-size: 25px;
+    color: rgb(22, 22, 92);
+    font-family: "Arial, helvetica, Neue", Helvetica, sans-serif;
+}
+del{
+    font-size: 18px;
+    color: #b9b8b8;
+}
+#luk{
+    height: 40px;
+    width: 280px;
+    background-color: white;
+}
+.red{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: rgb(143, 31, 31);
+    float: right;
+}
+.wishlist{
+    color: rgb(22, 22, 92);
+    margin-left: 85%;
+}

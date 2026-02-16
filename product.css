@@ -1,0 +1,149 @@
+.container{
+    height: 700px;
+    width: 1300px;
+    background-color: whitesmoke;
+    margin-left: 8%;
+    margin-top: 5%;
+}
+.header{
+    background-color: whitesmoke;
+    height: 200px;
+    width: 1300px;
+}
+h1{
+    padding-top: 2%;
+    padding-left: 5%;
+    float: left;
+    font-size: 40px;
+    font-family: monospace;
+    color: rgb(41, 41, 77);
+}
+ul{
+    float: right;
+    margin-top: 8%;
+}
+a{
+    text-decoration: none;
+    color: rgb(41, 41, 77);
+    margin-right: 30px;
+    font-size: larger;
+}
+a:hover{
+    background-color: rgb(41, 41, 77);
+    color: white;
+    padding: 10px 12px;
+    cursor: pointer;
+    margin-top: 4%;
+    border-radius: 20px;
+}
+#card{
+    background-color: white;
+    height: 480px;
+    width: 380px;
+    display: inline-block;
+    margin-left: 38px;
+    border-radius: 4%;
+}
+#box1{
+    background-color: rgb(216, 202, 202);
+    height: 225px;
+    width: 330px;
+    margin-left: 25px;
+    border-radius: 4%;
+    margin-top: 5%;
+}
+#box2{
+    background-color: white;
+    height: 200px;
+    width: 330px;
+    margin-top: 3%;
+    margin-left: 25px;
+}
+img{
+    height: 225px;
+    width: 330px;
+    border-radius: 4%;
+}
+h5{
+    color: rgb(41, 41, 77);
+    font-size: small;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+h4{
+    margin-left: 81%;
+    color: cyan;   
+}
+h3{
+    color: rgb(41, 41, 77);
+}
+nav{
+    color: rgb(41, 41, 77);
+    background-color: #ddd;
+    height: 40px;
+    width: 270px;
+    margin-left: 2%;
+    border-radius: 100px;
+    display: flex;
+}
+p{
+    margin-left: 5%;
+}
+.color{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-left: 3%;
+    margin-top: 5%;
+    
+}
+.blue{
+    background-color: blue;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 5%;
+    margin-top: 12%;
+}
+.orange{
+    background-color: orangered;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 5%;
+    margin-top: 12%;
+}
+.lightblue{
+    background-color: lightskyblue;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 5%;
+    margin-top: 12%;
+}
+.brown{
+    background-color: rgb(128, 30, 30);
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin: 5%;
+    margin-top: 12%;
+}
+.colors{
+    background-color: #ddd;
+    margin-left: 40%;
+    justify-content: center;
+}
+#bos{
+    height: 41px;
+    width: 325px;
+    background-color: white;
+}
+.black{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: black;
+    float: right;
+}
+
